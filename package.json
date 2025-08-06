@@ -1,0 +1,40 @@
+{
+  "name": "pradhan-mantri-job-dilao-yogna",
+  "version": "1.0.0",
+  "description": "Comprehensive Product Manager Jobs Scraper and API Service for Instahyre.com",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "cd api && npm start",
+    "dev": "cd api && npm run dev",
+    "install-deps": "npm install && cd api && npm install",
+    "setup": "./scripts/setup.sh",
+    "test": "cd api && npm test",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": [
+    "job-scraper",
+    "instahyre",
+    "product-manager",
+    "jobs-api",
+    "playwright",
+    "nodejs",
+    "python",
+    "postgresql"
+  ],
+  "author": "Yash",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YourUsername/PradhanMantriJobDilaoYogna.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YourUsername/PradhanMantriJobDilaoYogna/issues"
+  },
+  "homepage": "https://github.com/YourUsername/PradhanMantriJobDilaoYogna#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "python": ">=3.8.0"
+  }
+}
